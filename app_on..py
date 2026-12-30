@@ -1,6 +1,7 @@
 import json
 import requests
 import streamlit as st
+import os
 
 # ⚠️ 替换成你自己的 TRAE 个人访问令牌和 BOT_ID
 API_TOKEN = st.secrets.get("API_TOKEN", os.environ.get("API_TOKEN", "本地开发默认值"))
